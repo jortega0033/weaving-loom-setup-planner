@@ -1,0 +1,7 @@
+[project]
+name = "weaving-loom-setup-planner"
+description = "Loom setup for independent weaving studios"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
